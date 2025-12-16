@@ -1,0 +1,51 @@
+.form-field{
+    padding: 15px 0;
+}
+.form-field label{
+color: rgb(25, 108, 77);
+}
+.form-field input{
+    margin-top: 7px;
+    padding: 7px;
+    border: 1px solid rgb(174, 178, 176);
+    width: 330px;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.5s ease;
+}
+.form-field select{
+    margin-top: 7px;
+    padding: 7px;
+    border: 1px solid rgb(174, 178, 176);
+    width: 100%;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.5s ease;
+}
+.form-field select:focus{
+        border-color: orange;
+
+}
+
+.form-field input:focus{
+    border-color: orange;
+}
+.form-field textarea{
+    padding: 7px;
+    border: 1px solid rgb(193, 189, 189);
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.5s ease;
+}
+.form-field textarea:focus{
+    border-color: orange;
+}
+
+.form-field button{
+    transition: opacity 0.5s ease;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgb(207, 203, 203);
+}
+.form-field button:hover{
+    opacity: 0.8;
+}
